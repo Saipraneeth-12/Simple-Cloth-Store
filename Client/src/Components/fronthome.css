@@ -1,0 +1,85 @@
+.front {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('https://tse2.mm.bing.net/th?id=OIP.AkHD-RK8HZtwqJFBqR6fvQHaEK&pid=Api&P=0&h=180');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .header-container {  
+    padding-left: clamp(2.5rem, 10vw, 6rem); 
+    padding-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .head {
+    font-size: clamp(3rem, 10vw, 6rem); 
+    margin-right: 20px;
+    color: white;
+  }
+  
+  .headline {
+    text-align: center;
+    margin: 20px 0;   
+    color: white;
+    font-weight: 100;
+    padding: 20px;
+    border-radius: 35px;
+  }
+  
+  .categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .category {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 1 1 calc(25% - 40px);
+    box-sizing: border-box;
+    text-align: center;
+    opacity: 0.95;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .category p{
+    color: white;
+  }
+  
+  .btn-primary {
+    background-color: white;
+    color: darkslategrey;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+  
+@media screen and (max-width:430px) {
+    .categories-container{
+        display: flex;
+        flex-direction: column;
+        width: 350px;              
+    }   
+}
+
+.category:hover{
+    background-color: rgba(185, 207, 198, 0.328);
+    padding: 18px;
+  }

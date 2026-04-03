@@ -1,0 +1,64 @@
+.front {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('https://virtualbackgrounds.site/wp-content/uploads/2021/02/womens-clothing-store.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .head {
+    font-size: clamp(3rem, 10vw, 6rem);
+    color: white;
+  }
+  
+  .headline {
+    text-align: center;
+    margin: 20px 0;
+    color: white;
+    font-weight: 100;
+    padding: 20px;
+    border-radius: 35px;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  }
+  
+  .categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .category {
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 1 1 calc(25% - 40px);
+    box-sizing: border-box;
+    text-align: center;
+  }
+  
+  .btn-primary {
+    background-color: white;
+    color: darkslategrey;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+  

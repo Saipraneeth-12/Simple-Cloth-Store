@@ -1,0 +1,72 @@
+.bill-container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.bill-header {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed #ccc;
+}
+
+.bill-details {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.bill-details p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.total-price {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.discount {
+    color: green;
+}
+
+.address-section {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #f9f9f9;
+    margin-top: 15px;
+}
+
+.address-section button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.order-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    font-size: 1em;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.order-btn:hover {
+    background: darkgreen;
+}

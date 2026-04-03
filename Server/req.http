@@ -1,0 +1,213 @@
+GET http://localhost:4000/user-Api/user
+
+###
+### Get user by email
+GET http://localhost:4000/user-Api/user/saipraneethkukunoor45@gmail.com
+
+###
+### Create / check user (upsert)
+POST http://localhost:4000/user-Api/user
+Content-Type: application/json
+
+{
+    "role": "Customer",
+    "userName": "John Doe",
+    "email": "johndoe@example.com",
+    "password": "securePassword123",
+    "cart": [],
+    "history": [],
+    "searchHistory": []
+}
+
+###
+### Delete user by email
+DELETE http://localhost:4000/user-Api/user/johndoe@example.com
+
+###
+### Get cart (by email query param)
+GET http://localhost:4000/user-Api/user/cart?email=saipraneethkukunoor45@gmail.com
+
+###
+### Add item to cart
+POST http://localhost:4000/user-Api/user/cart
+Content-Type: application/json
+
+{
+    "wearType": "shirts",
+    "productId": "67c076732cfbe27d2b2bf0c6",
+    "email": "saipraneethkukunoor45@gmail.com"
+}
+
+###
+### Remove item from cart (query params)
+DELETE http://localhost:4000/user-Api/user/cart?productId=67c076732cfbe27d2b2bf0c6&wearType=shirts&email=saipraneethkukunoor45@gmail.com
+
+###
+### Update cart item order status
+PUT http://localhost:4000/user-Api/user/cart/update
+Content-Type: application/json
+
+{
+    "email": "saipraneethkukunoor45@gmail.com",
+    "productId": "67c076c32cfbe27d2b2bf0e2",
+    "wearType": "shirts",
+    "orderState": "shipped"
+}
+
+###
+### Move cart item to order history (place order)
+POST http://localhost:4000/user-Api/user/history
+Content-Type: application/json
+
+{
+    "email": "saipraneethkukunoor45@gmail.com",
+    "productId": "67c076732cfbe27d2b2bf0c6",
+    "wearType": "shirts",
+    "orderStatus": "shipped",
+    "totalCost": 38.99
+}
+
+
+### ─────────────────────────────────────────
+###  ADMIN API
+### ─────────────────────────────────────────
+
+### Get all admins
+GET http://localhost:4000/admin-Api/admin
+
+###
+### Get admin by email
+GET http://localhost:4000/admin-Api/admin/saipraneethkukunoor703@gmail.com
+
+###
+### Create admin
+POST http://localhost:4000/admin-Api/admin
+Content-Type: application/json
+
+{
+    "role": "Admin",
+    "userName": "Sai Praneeth",
+    "email": "saipraneethkukunoor703@gmail.com",
+    "password": "securePassword123",
+    "orders": []
+}
+
+###
+### Delete admin by email
+DELETE http://localhost:4000/admin-Api/admin/saipraneethkukunoor703@gmail.com
+
+###
+### Add order to admin orders list
+POST http://localhost:4000/admin-Api/admin/orders
+Content-Type: application/json
+
+{
+    "email": "saipraneethkukunoor45@gmail.com",
+    "productId": "67c076c32cfbe27d2b2bf0e2",
+    "wearType": "shirts",
+    "totalCost": 38.99,
+    "address": "John Doe, 123 Main St, Hyderabad, Telangana - 500001, India"
+}
+
+
+### ─────────────────────────────────────────
+###  BRAND API
+### ─────────────────────────────────────────
+
+### Get all shirts
+GET http://localhost:4000/brand-Api/brands/shirts
+
+###
+### Get all t-shirts
+GET http://localhost:4000/brand-Api/brands/t-shirts
+
+###
+### Get all pants
+GET http://localhost:4000/brand-Api/brands/pants
+
+###
+### Get single product by wearType and productId
+GET http://localhost:4000/brand-Api/brands/shirts/67c076732cfbe27d2b2bf0c6
+
+###
+### Filter products
+POST http://localhost:4000/brand-Api/brands/filter
+Content-Type: application/json
+
+{
+    "wearType": "shirts",
+    "gender": "M",
+    "ageGroup": "Adult"
+}
+
+###
+### Filter - only wearType
+POST http://localhost:4000/brand-Api/brands/filter
+Content-Type: application/json
+
+{
+    "wearType": "t-shirts"
+}
+
+###
+### Filter - female casual shirts
+POST http://localhost:4000/brand-Api/brands/filter
+Content-Type: application/json
+
+{
+    "wearType": "shirts",
+    "gender": "F",
+    "category": "fashion"
+}
+
+###
+### Add new product (admin only)
+POST http://localhost:4000/brand-Api/brands/add
+Content-Type: application/json
+
+{
+    "wearType": "shirts",
+    "brands": [
+        {
+            "adminId": "67d573b5046ba242c0ee95a0",
+            "brandImg": "https://tse2.mm.bing.net/th?id=OIP.GPyrMtdRY20bVhJydwLs0QHaLH&pid=Api&P=0&h=180",
+            "brand": "Urban Classic",
+            "price": 35.99,
+            "gender": "M",
+            "size": "L",
+            "ageGroup": "Adult",
+            "category": "casual",
+            "stock": 30,
+            "review": []
+        }
+    ]
+}
+
+
+### ─────────────────────────────────────────
+###  GEMINI AI API
+### ─────────────────────────────────────────
+
+### Extract filters from natural language query
+POST http://localhost:4000/gemini-api/process-input
+Content-Type: application/json
+
+{
+    "query": "Show me men's formal shirts"
+}
+
+###
+POST http://localhost:4000/gemini-api/process-input
+Content-Type: application/json
+
+{
+    "query": "Blue PUMA t-shirts for adults"
+}
+
+###
+POST http://localhost:4000/gemini-api/process-input
+Content-Type: application/json
+
+{
+    "query": "Women's casual pants under $50"
+}

@@ -1,0 +1,73 @@
+html,body{
+    padding: 0;
+    margin: 0;
+    width: 100vw;
+    overflow-x:hidden;
+    min-height: 100vh;
+    
+}
+.main{
+    width: 100vw;
+    min-height: 90vh;
+    height:auto;
+    padding: 20px;
+}
+
+.msg{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 10px;
+    font-weight: 500;
+}
+.noSign{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    background-color: rgba(29, 22, 22, 0.827);
+    color: white;
+    border-color: none;
+    border-radius: 2px;
+    border: none;
+    width: 60px;
+    height: 30px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+
+}
+.button Link{
+    color: aqua;
+}
+.button:hover{
+    width: 63px;
+    height: 32px;
+    background-color:rgba(48, 39, 39, 0.674);
+}
+.Link:hover{
+    font-size: 20px;
+}
+.brand a:hover {
+    color: rgb(211, 145, 23);
+    text-decoration: underline;
+    font-weight: 400;
+    font-size: 16.5px;
+}
+.brand a{
+    text-decoration: none;
+}
+
+.buto{
+    background-color: rgba(29, 22, 22, 0.827);
+    color: white;
+    border-color: none;
+    border-radius: 2px;
+    border: none;
+    width: 83px;
+    height: 33px;
+    margin-top: 20px;
+}

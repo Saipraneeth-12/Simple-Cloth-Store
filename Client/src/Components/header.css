@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+    
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto ; 
+}
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    z-index: 1000;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 1px 1px 5px black;
+   
+}
+.text-decoration-none:hover{
+    color: blue;
+}
+.nextbar{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+.searc{
+    width:350px;
+    height: 35px;
+    padding: 10px;
+}
+
+.box2{
+    padding-top: 0;
+    margin-top: 0;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.fasearch:hover{
+    border: 1px black;
+}
+
+@media screen and (max-width:993px) {
+    
+    .menu{
+        display: flex;
+        flex-direction: column;
+        gap:3px;
+        justify-content: center;
+    }
+    .lo{
+        width: 40px;
+        height: 6px;
+        padding: 3px 5px;
+        border-radius: 2px;
+        background-color: rgb(0, 0, 0);
+    }   
+    .box1{
+        display: none;
+    }
+}
+
+@media screen and (max-width:759px) and (min-width:360px) {
+    .set{
+        display: flex;
+        justify-content: end;
+        margin-top: 10px;
+        gap:40px;
+    }
+    .searc{
+        width: 280px;        
+    }
+}
+
+@media screen and (max-width:379px) {
+    .set{
+        display: flex;
+        justify-content: end;
+        margin-top: 10px;
+        gap:40px;
+    }    
+}
+@media screen and (min-width:515px) and (max-width:674px)  {
+    .searc{
+        width:400px;
+    }    
+}
+@media screen and (max-width:515px) and (min-width:415px) {
+    .searc{
+        width: 300px;
+    }    
+}
+@media screen and (max-width:415px) and (min-width:350px) {
+    .searc{
+        width: 240px;    
+    }      
+}
+@media screen and (max-width:349px) {
+    .searc{
+        width:190px;
+    }    
+}
+
+.but{
+    border: none;
+}
+.location-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  .location-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+  }
+  
+  .location-dialog {
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .dialog-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .dialog-buttons {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .dialog-buttons .btn {
+    padding: 5px 15px;
+    font-size: 1rem;
+  }
+  .search-container{
+    position: fixed;
+    top: calc(50px + 20px);
+    padding: 20px;
+    z-index: 2000;
+    background: white;
+    color: black;
+    width: 100%;
+    min-height: 200px; 
+    height: auto;   
+    border: 1px 1px 5px black;
+  }
+  
+.search-item {
+    color: black;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.search-item:hover {
+    background: #f1f1f1;
+}

@@ -1,0 +1,26 @@
+.addCart,.removeCart { 
+    background-color: #007bff;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+@media screen and (min-width:768px) {
+    .dataError{
+        display: block;
+        gap: 50px;
+        padding: 100px 200px;
+
+    }
+    
+}
+@media screen and (max-width:769px) {
+    .dataError{
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
