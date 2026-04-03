@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import "./Address.css";
+import "./address.css";
 import { useNavigate } from "react-router-dom";
 
 function Address() {
