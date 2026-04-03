@@ -1,5 +1,7 @@
 # OneStep — Clothing E-Commerce Platform
 
+🌐 **Live Demo:** https://69cfa81c05c70d05b9812fd3--simpleclothstore.netlify.app
+
 A full-stack clothing store with AI-powered search, dual roles (Customer & Admin), and Clerk authentication.
 
 ## Tech Stack
